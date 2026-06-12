@@ -1,0 +1,80 @@
+
+body{
+    text-align:center;
+    background:#ffe6f0;
+    font-family:Arial;
+    overflow:hidden;
+}
+
+h1{
+    color:#ff4081;
+    font-size:50px;
+    animation:bounce 1s infinite alternate;
+}
+
+img{
+    width:250px;
+    border-radius:20px;
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.box{
+    width:220px;
+    height:220px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:scale(1.1);
+}
+
+.box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+@keyframes bounce{
+    from{transform:translateY(0);}
+    to{transform:translateY(-20px);}
+}
+
+.confetti{
+    position:absolute;
+    font-size:30px;
+    animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform:translateY(100vh);
+    }
+}
+.randomPic{
+    animation: pop 0.5s ease;
+}
+
+@keyframes pop{
+    from{
+        transform: scale(0);
+        opacity:0;
+    }
+    to{
+        transform: scale(1);
+        opacity:1;
+    }
+}
